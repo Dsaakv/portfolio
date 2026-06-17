@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="no">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dennis Aakvik | Portefølje</title>
+    <!-- CSS stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">DAA</a>
+
+            <nav class="nav-links">
+                <a href="#about" data-no="Om meg" data-en="About">Om meg</a>
+                <a href="#skills" data-no="Ferdigheter" data-en="Skills">Ferdigheter</a>
+                <a href="#projects" data-no="Prosjekter" data-en="Projects">Prosjekter</a>
+                <a href="#contact" data-no="Kontakt" data-en="Contact">Kontakt</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="lang-selector">
+                    <button class="lang-btn active" data-lang="no">NO</button>
+                    <span class="lang-separator">/</span>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+
+                <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle theme">
+                    <i class="fa-regular fa-moon"></i>
+                </button>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <i class="fa-solid fa-bars-staggered"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav">
+        <a href="#about" data-no="Om meg" data-en="About">Om meg</a>
+        <a href="#skills" data-no="Ferdigheter" data-en="Skills">Ferdigheter</a>
+        <a href="#projects" data-no="Prosjekter" data-en="Projects">Prosjekter</a>
+        <a href="#contact" data-no="Kontakt" data-en="Contact">Kontakt</a>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="hero-badge" data-no="Hei, jeg er" data-en="Hi, I'm">Hei, jeg er</span>
+                <h1 class="hero-title">Dennis Aakvik</h1>
+                <h2 class="hero-subtitle" data-no="Student i anvendt datateknologi &amp; juniorutvikler"
+                    data-en="Applied Datatechnology student &amp; junior developer">Student i anvendt datateknologi
+                    &amp; juniorutvikler</h2>
+                <p class="hero-description"
+                    data-no="Jeg fokuserer på å skape ryddige og funksjonelle nettløsninger. Med kunnskap om både frontend og backend-systemer med Java, bygger jeg solide fundamenter fra bunnen av."
+                    data-en="I focus on building clean and functional web applications. With knowledge of both frontend and Java-based backend systems, I build solid foundations from scratch.">
+                    Jeg fokuserer på å skape ryddige og funksjonelle nettløsninger. Med kunnskap om både frontend og
+                    backend-systemer med Java, bygger jeg solide fundamenter fra bunnen av.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary" data-no="Se prosjekter" data-en="View Projects">Se
+                        prosjekter</a>
+                    <a href="#contact" class="btn btn-secondary" data-no="Ta kontakt" data-en="Get in touch">Ta
+                        kontakt</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <!-- Abstract geometric styling component -->
+                <div class="blob-glow"></div>
+                <div class="code-card">
+                    <div class="code-header">
+                        <span class="code-dot red"></span>
+                        <span class="code-dot yellow"></span>
+                        <span class="code-dot green"></span>
+                        <span class="code-file">Dennis.java</span>
+                    </div>
+                    <pre><code><span class="keyword">public class</span> <span class="class-name">Dennis</span> {
+    <span class="keyword">public static void</span> <span class="method">main</span>(String[] args) {
+        Developer dennis = <span class="keyword">new</span> Developer();
+        dennis.setName(<span class="string">"Dennis Aakvik"</span>);
+        dennis.setRole(<span class="string">"Junior Developer"</span>);
+        dennis.setEducation(<span class="string">"Applied Datatechnology"</span>);
+        
+        System.out.println(<span class="string">"Ready to build!"</span>);
+    }
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- About & Education Section -->
+        <section class="about section-padding" id="about">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title" data-no="Om meg" data-en="About me">Om meg</h2>
+                    <span class="section-subtitle" data-no="Min bakgrunn og utdanning"
+                        data-en="My background and education">Min bakgrunn og utdanning</span>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h3 data-no="Hvem er jeg?" data-en="Who am I?">Hvem er jeg?</h3>
+                        <p data-no="Jeg er en motivert juniorutvikler som for tiden tar en bachelorgrad i anvendt datateknologi. Jeg trives godt med å løse problemer og skape brukervennlige digitale løsninger."
+                            data-en="I am a motivated junior developer currently pursuing a degree in Applied Datatechnology. I enjoy solving problems and creating user-friendly digital solutions.">
+                            Jeg er en motivert juniorutvikler som for tiden tar en bachelorgrad i anvendt datateknologi.
+                            Jeg trives godt med å løse problemer og skape brukervennlige digitale løsninger.
+                        </p>
+                        <p data-no="Som utvikler i startfasen legger jeg stor vekt på å lære meg beste praksis og skrive ryddig, vedlikeholdbar kode. Jeg har god kjennskap til frontend-teknologier, i tillegg til backend-programmering i Java."
+                            data-en="As an aspiring developer, I place great emphasis on learning best practices and writing clean, maintainable code. I have a solid understanding of frontend technologies, alongside backend programming in Java.">
+                            Som utvikler i startfasen legger jeg stor vekt på å lære meg beste praksis og skrive ryddig,
+                            vedlikeholdbar kode. Jeg har god kjennskap til frontend-teknologier, i tillegg til
+                            backend-programmering i Java.
+                        </p>
+                    </div>
+
+                    <div class="education-timeline">
+                        <h3 data-no="Utdanning" data-en="Education">Utdanning</h3>
+                        <div class="timeline-item">
+                            <span class="timeline-date">2024 - Nå / Present</span>
+                            <h4 class="timeline-title" data-no="Bachelor i Anvendt Datateknologi"
+                                data-en="Bachelor in Applied Datatechnology">Bachelor i Anvendt Datateknologi</h4>
+                            <p class="timeline-desc"
+                                data-no="Fokus på programmering (Java, JavaScript), webutvikling, databaser, nettverk, og systemutvikling."
+                                data-en="Focus on programming (Java, JavaScript), web development, databases, networking, and systems design.">
+                                Fokus på programmering (Java, JavaScript), webutvikling, databaser, nettverk, og
+                                systemutvikling.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills section-padding" id="skills">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title" data-no="Ferdigheter" data-en="Skills">Ferdigheter</h2>
+                    <span class="section-subtitle" data-no="Hva jeg jobber med" data-en="What I work with">Hva jeg
+                        jobber med</span>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- HTML & CSS Card -->
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
+                        <h3>HTML &amp; CSS</h3>
+                        <p data-no="Bygger semantiske og responsive nettsider. God forståelse for moderne CSS Layouts som Flexbox og Grid."
+                            data-en="Building semantic and responsive web pages. Strong understanding of modern CSS Layouts like Flexbox and Grid.">
+                            Bygger semantiske og responsive nettsider. God forståelse for moderne CSS Layouts som
+                            Flexbox og Grid.
+                        </p>
+                    </div>
+
+                    <!-- JavaScript Card -->
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fa-brands fa-js"></i></div>
+                        <h3>JavaScript</h3>
+                        <p data-no="Skaper interaktivitet på klientsiden, DOM-manipulering, hendelseshåndtering og asynkron API-kommunikasjon."
+                            data-en="Creating client-side interactivity, DOM manipulation, event handling, and asynchronous API communication.">
+                            Skaper interaktivitet på klientsiden, DOM-manipulering, hendelseshåndtering og asynkron
+                            API-kommunikasjon.
+                        </p>
+                    </div>
+
+                    <!-- Java Card -->
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fa-brands fa-java"></i></div>
+                        <h3>Java (Backend)</h3>
+                        <p data-no="Utvikler robust objektorientert kode. Kjennskap til backend-utvikling, databasetilkobling og logikk-håndtering."
+                            data-en="Developing robust object-oriented code. Familiar with backend development, database integration, and business logic.">
+                            Utvikler robust objektorientert kode. Kjennskap til backend-utvikling, databasetilkobling og
+                            logikk-håndtering.
+                        </p>
+                    </div>
+
+                    <!-- Spring Boot Card -->
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fa-solid fa-leaf"></i></div>
+                        <h3>Spring Boot</h3>
+                        <p data-no="Utvikler robuste REST API-er og backend-tjenester med Spring Boot-rammeverket og Spring Security."
+                            data-en="Developing robust REST APIs and backend services using the Spring Boot framework and Spring Security.">
+                            Utvikler robuste REST API-er og backend-tjenester med Spring Boot-rammeverket og Spring
+                            Security.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects section-padding" id="projects">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title" data-no="Prosjekter" data-en="Projects">Prosjekter</h2>
+                    <span class="section-subtitle" data-no="Utvalgte arbeider" data-en="Selected work">Utvalgte
+                        arbeider</span>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 (Interactive Guestbook Widget) -->
+                    <div class="project-card interactive-demo-card">
+                        <div class="project-content">
+                            <span class="project-category" data-no="Backend Integrasjon"
+                                data-en="Backend Integration">Backend Integration</span>
+                            <h3 class="project-title" data-no="Spring Boot Gjestebok &amp; API"
+                                data-en="Spring Boot Guestbook &amp; API">Spring Boot Gjestebok &amp; API</h3>
+                            <p class="project-desc"
+                                data-no="Kobler frontend og backend ved å sende innmeldinger som lagres i en database. Skriv en hilsen under for å teste!"
+                                data-en="Connects frontend and backend by submitting messages stored in a database. Leave a greeting below to test!">
+                                Kobler frontend og backend ved å sende innmeldinger som lagres i en database. Skriv en
+                                hilsen under for å teste!
+                            </p>
+
+                            <!-- Guestbook Form & Grid -->
+                            <div class="guestbook-widget">
+                                <form class="guestbook-form" id="widget-guestbook-form">
+                                    <div class="input-group">
+                                        <input type="text" id="guestbook-name-input" placeholder="Ditt navn..."
+                                            required>
+                                        <button type="submit" class="btn-guestbook-send" data-no="Send"
+                                            data-en="Send">Send</button>
+                                    </div>
+                                    <textarea id="guestbook-msg-input" placeholder="Skriv en hilsen..." rows="2"
+                                        required></textarea>
+                                </form>
+
+                                <div class="guestbook-grid-container">
+                                    <span class="guestbook-header" data-no="Mottatte meldinger (Spring Boot API / H2)"
+                                        data-en="Received Messages (Spring Boot API / H2)">Mottatte meldinger (Spring
+                                        Boot API / H2)</span>
+                                    <div class="guestbook-grid" id="guestbook-messages-grid">
+                                        <!-- Messages dynamically injected by JS -->
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="project-tags" style="margin-top: 20px;">
+                                <span class="tag">Java</span>
+                                <span class="tag">Spring Boot</span>
+                                <span class="tag">PostgreSQL / H2</span>
+                                <span class="tag">REST API</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 (Interactive Widget) -->
+                    <div class="project-card interactive-demo-card">
+                        <div class="project-content">
+                            <span class="project-category" data-no="Interaktiv Applikasjon"
+                                data-en="Interactive Application">Interaktiv Applikasjon</span>
+                            <h3 class="project-title" data-no="Interaktiv Oppgavebehandler"
+                                data-en="Interactive Task Planner">Interaktiv Oppgavebehandler</h3>
+                            <p class="project-desc"
+                                data-no="En funksjonell applikasjon bygget med ren HTML, CSS og Javascript. Prøv å legg til, fullfør eller slett oppgaver direkte under!"
+                                data-en="A fully functional widget built with pure HTML, CSS, and Javascript. Try adding, completing, or deleting tasks directly below!">
+                                En funksjonell applikasjon bygget med ren HTML, CSS og Javascript. Prøv å legg til,
+                                fullfør eller slett oppgaver direkte under!
+                            </p>
+
+                            <!-- Interactive Task Widget -->
+                            <div class="task-widget">
+                                <div class="widget-progress">
+                                    <div class="progress-info">
+                                        <span data-no="Fremgang" data-en="Progress">Fremgang</span>
+                                        <span class="progress-count">0/3</span>
+                                    </div>
+                                    <div class="progress-bar-container">
+                                        <div class="progress-bar"></div>
+                                    </div>
+                                </div>
+
+                                <form class="widget-form" id="widget-task-form">
+                                    <input type="text" id="widget-task-input" placeholder="Ny oppgave..." required>
+                                    <select id="widget-task-category">
+                                        <option value="frontend" data-no="Frontend" data-en="Frontend">Frontend</option>
+                                        <option value="backend" data-no="Backend" data-en="Backend">Backend</option>
+                                        <option value="study" data-no="Studie" data-en="Study">Studie</option>
+                                    </select>
+                                    <button type="submit" class="btn-widget-add" aria-label="Legg til"><i
+                                            class="fa-solid fa-plus"></i></button>
+                                </form>
+
+                                <ul class="widget-task-list" id="widget-task-list">
+                                    <!-- Dynamic tasks injected here by JS -->
+                                </ul>
+                            </div>
+
+                            <div class="project-tags" style="margin-top: 20px;">
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag" data-no="Lokal Lagring" data-en="Local Storage">Lokal Lagring</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 (Interactive Widget) -->
+                    <div class="project-card interactive-demo-card">
+                        <div class="project-content">
+                            <span class="project-category" data-no="Interaktiv Applikasjon"
+                                data-en="Interactive Application">Interaktiv Applikasjon</span>
+                            <h3 class="project-title" data-no="Personlig Budsjett &amp; Økonomi"
+                                data-en="Personal Budget &amp; Finance">Personlig Budsjett &amp; Økonomi</h3>
+                            <p class="project-desc"
+                                data-no="En budsjettapplikasjon som hjelper deg med å holde oversikt over inntekter og utgifter i sanntid. Legg til en transaksjon under!"
+                                data-en="A budget planner application helping you track income and expenses in real-time. Try adding a transaction below!">
+                                En budsjettapplikasjon som hjelper deg med å holde oversikt over inntekter og utgifter i
+                                sanntid. Legg til en transaksjon under!
+                            </p>
+
+                            <!-- Interactive Finance Widget -->
+                            <div class="finance-widget">
+                                <div class="finance-summary">
+                                    <div class="summary-card balance">
+                                        <span class="summary-label" data-no="Balanse" data-en="Balance">Balanse</span>
+                                        <span class="summary-value" id="finance-balance">0 kr</span>
+                                    </div>
+                                    <div class="summary-card income">
+                                        <span class="summary-label" data-no="Inntekt" data-en="Income">Inntekt</span>
+                                        <span class="summary-value" id="finance-income">+0 kr</span>
+                                    </div>
+                                    <div class="summary-card expense">
+                                        <span class="summary-label" data-no="Utgift" data-en="Expense">Utgift</span>
+                                        <span class="summary-value" id="finance-expense">-0 kr</span>
+                                    </div>
+                                </div>
+
+                                <div class="widget-progress">
+                                    <div class="progress-info">
+                                        <span data-no="Forbruk av inntekt" data-en="Income spent">Forbruk av
+                                            inntekt</span>
+                                        <span class="finance-progress-pct">0%</span>
+                                    </div>
+                                    <div class="progress-bar-container">
+                                        <div class="finance-progress-bar"
+                                            style="height: 100%; background-color: var(--accent); width: 0%; border-radius: 4px; transition: width 0.35s ease-out;">
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <form class="widget-form" id="widget-finance-form"
+                                    style="flex-direction: column; gap: 8px;">
+                                    <div style="display: flex; gap: 8px; width: 100%;">
+                                        <input type="text" id="finance-desc-input" placeholder="Beskrivelse..." required
+                                            style="flex: 2;">
+                                        <input type="number" id="finance-amount-input" placeholder="Beløp..." required
+                                            style="flex: 1;">
+                                    </div>
+                                    <div style="display: flex; gap: 8px; width: 100%;">
+                                        <select id="finance-type-select" style="flex: 1;">
+                                            <option value="income" data-no="Inntekt (+)" data-en="Income (+)">Inntekt
+                                                (+)</option>
+                                            <option value="expense" data-no="Utgift (-)" data-en="Expense (-)">Utgift
+                                                (-)</option>
+                                        </select>
+                                        <select id="finance-category-select" style="flex: 1;">
+                                            <option value="salary" data-no="Lønn / Jobb" data-en="Salary / Job">Lønn /
+                                                Jobb</option>
+                                            <option value="food" data-no="Mat &amp; Drikke" data-en="Food &amp; Drinks">
+                                                Mat &amp; Drikke</option>
+                                            <option value="living" data-no="Bo &amp; Faste utgifter"
+                                                data-en="Living &amp; Rent">Bo &amp; Faste utgifter</option>
+                                            <option value="fun" data-no="Fritid &amp; Gøy" data-en="Leisure &amp; Fun">
+                                                Fritid &amp; Gøy</option>
+                                        </select>
+                                        <button type="submit" class="btn-widget-add" aria-label="Legg til"
+                                            style="padding: 8px 16px;"><i class="fa-solid fa-plus"></i></button>
+                                    </div>
+                                </form>
+
+                                <ul class="widget-task-list" id="widget-transaction-list"
+                                    style="margin-top: 12px; max-height: 140px;">
+                                    <!-- Transactions dynamically injected by JS -->
+                                </ul>
+                            </div>
+
+                            <div class="project-tags" style="margin-top: 20px;">
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag" data-no="Lokal Lagring" data-en="Local Storage">Lokal Lagring</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section-padding" id="contact">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title" data-no="Kontakt" data-en="Contact">Kontakt</h2>
+                    <span class="section-subtitle" data-no="La oss komme i kontakt" data-en="Let's connect">La oss komme
+                        i kontakt</span>
+                </div>
+
+                <div class="contact-box">
+                    <h3 data-no="Interessert i et samarbeid?" data-en="Interested in working together?">Interessert i et
+                        samarbeid?</h3>
+                    <p data-no="Jeg er alltid på utkikk etter nye muligheter, enten det er praksisplass, prosjekter eller en prat om teknologi. Send meg en e-post!"
+                        data-en="I am always looking for new opportunities, whether it's an internship, project collaborations, or just a chat about tech. Drop me an email!">
+                        Jeg er alltid på utkikk etter nye muligheter, enten det er praksisplass, prosjekter eller en
+                        prat om teknologi. Send meg en e-post!
+                    </p>
+
+                    <a href="mailto:dannis.sviggum@hotmail.com" class="btn btn-primary contact-email">
+                        <i class="fa-regular fa-envelope"></i> dannis.sviggum@hotmail.com
+                    </a>
+
+                    <div class="social-links">
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i
+                                class="fa-brands fa-github"></i></a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"
+                            aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <p>&copy; 2026 Dennis Aakvik. <span data-no="Alle rettigheter reservert."
+                    data-en="All rights reserved.">Alle rettigheter reservert.</span></p>
+        </div>
+    </footer>
+
+    <!-- JS script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
